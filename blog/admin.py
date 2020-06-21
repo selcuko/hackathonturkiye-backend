@@ -14,10 +14,12 @@ class PostAdmin(admin.ModelAdmin):
         'edited_at',
         'thumbnail',
         'priority',
+        'published_at',
     )
     readonly_fields = [
         'created_at',
         'edited_at',
+        #'published_at',
     ]
     list_display = [
         'title',
